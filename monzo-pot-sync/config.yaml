@@ -1,5 +1,5 @@
 name: Monzo Credit Card Pot Sync
-version: "1.0.0"
+version: "1.0.1"
 slug: monzo_pot_sync
 description: Keeps a Monzo pot in sync with your credit card balances
 url: https://github.com/TheAdamGalloway/monzo-credit-card-pot-sync
